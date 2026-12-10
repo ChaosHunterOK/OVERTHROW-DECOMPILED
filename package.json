@@ -1,0 +1,45 @@
+{
+  "name": "overthrow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "desktop.cjs",
+  "scripts": {
+    "start": "node main.js",
+    "desktop": "electron .",
+    "dist:win": "electron-builder --win portable",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "build": {
+    "appId": "com.overthrow.game",
+    "productName": "Overthrow",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop.cjs",
+      "main.js",
+      "index.html",
+      "index_1.html",
+      "images/**/*",
+      "media/**/*",
+      "stuff/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  },
+  "desktop": "electron .",
+  "dist:win": "electron-builder --win portable",
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
